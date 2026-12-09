@@ -21,6 +21,7 @@ A [KnpMenu](https://github.com/KnpLabs/KnpMenu) seasoned plugin that assists wit
 
 ## Requirements
 
+* PHP 8.4+
 * CakePHP 5.0+ (use the [4.x branch](https://github.com/icings/menu/tree/4.x) of this plugin if you need CakePHP 4
   compatibility)
 * KnpMenu 3.3+
